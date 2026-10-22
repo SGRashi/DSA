@@ -1,0 +1,8 @@
+# Compiled C/C++ files
+*.o
+*.out
+*.exe
+a.out
+
+# Build directories
+build/

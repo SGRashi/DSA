@@ -1,0 +1,37 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int arrayFunction(vector<int>& nums, int x) {
+    int low = 0;
+    int high = nums.size() - 1;
+    while(low<=high) {
+        int mid = (low+high)/2;
+        if(nums[mid]>=x)
+        {
+            high = mid-1;
+        }
+        else
+        low = mid +1;
+    }
+    return low;
+}
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int n;
+    cin >> n;
+    int t;
+    cin >> t;
+
+    vector<int> arr(n);
+    for (int i = 0; i < n; i++) {
+        cin >> arr[i];
+    }
+
+    int result = arrayFunction(arr, t);
+    cout << result << '\n';
+
+    return 0;
+}
